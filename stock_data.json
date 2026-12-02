@@ -45,12 +45,6 @@
       "unit": "百萬美元",
       "financials": [
         {
-          "date": "2025-06",
-          "revenue": 0.0,
-          "net_income": 0.0,
-          "operating_cash_flow": 0.0
-        },
-        {
           "date": "2025-09",
           "revenue": 102466.0,
           "net_income": 27466.0,
@@ -116,12 +110,6 @@
           "revenue": 96221.0,
           "net_income": 59688.0,
           "operating_cash_flow": 24077.0
-        },
-        {
-          "date": "2026-10",
-          "revenue": 0.0,
-          "net_income": 0.0,
-          "operating_cash_flow": 0.0
         }
       ]
     },
@@ -241,12 +229,6 @@
           "operating_cash_flow": 26032.0
         },
         {
-          "date": "2026-06",
-          "revenue": 0.0,
-          "net_income": 0.0,
-          "operating_cash_flow": 0.0
-        },
-        {
           "date": "2026-09",
           "revenue": 201944.0,
           "net_income": 20685.0,
@@ -302,12 +284,6 @@
       "type": "TW",
       "unit": "億新台幣",
       "financials": [
-        {
-          "date": "2025-06",
-          "revenue": 0.0,
-          "net_income": 0.0,
-          "operating_cash_flow": 0.0
-        },
         {
           "date": "2025-09",
           "revenue": 1420.97,
